@@ -1,3 +1,5 @@
+
+
 学习python时，爬虫是一种简单上手的方式，应该也是一个必经阶段。本项目用Scrapy框架实现了抓取豆瓣top250电影，并将图片及其它信息保存下来。爬取豆瓣top250电影不需要登录、没有JS解析、而且只有10页内容，用来练手，太合适不过了。
 
 ## 我的开发环境
@@ -15,7 +17,7 @@
 + items.py:豆瓣top250电影字段
 + middlewares.py、user_agents.py:从维护的UserAgent池中随机选取
 + settings.py:配置文件
-+ main.py:免去在命令行输入运行指令
++ main.py:免去在命令行输入运行指令（python main.py）
 
 
 ## 页面抓取内容分析
